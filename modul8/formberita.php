@@ -91,7 +91,7 @@
 
     <form action="proses_berita.php" method="post" onsubmit="return validateForm();">
         <?php
-        $jumlahBerita = 3;
+        $jumlahBerita = 1;
         for ($i = 1; $i <= $jumlahBerita; $i++) {
             echo "<h3>Berita $i</h3>";
             echo "<label for='judul_$i'>Judul Berita:</label>";
