@@ -8,11 +8,11 @@
         body {
             font-family: Arial, sans-serif;
             padding: 20px;
-            background: #1717af;
+            background: #f4f4f9;
         }
         h1 {
             text-align: center;
-            color: #d9ff00ae;
+            color: #333;
         }
         form {
             max-width: 600px;
@@ -31,7 +31,7 @@
             width: 100%;
             padding: 10px;
             margin: 8px 0 5px;
-            border: 1px solid #43ca00;
+            border: 1px solid #ddd;
             border-radius: 4px;
             box-sizing: border-box;
         }
@@ -91,7 +91,7 @@
 
     <form action="proses_berita.php" method="post" onsubmit="return validateForm();">
         <?php
-        $jumlahBerita = 1;
+        $jumlahBerita = 3;
         for ($i = 1; $i <= $jumlahBerita; $i++) {
             echo "<h3>Berita $i</h3>";
             echo "<label for='judul_$i'>Judul Berita:</label>";
